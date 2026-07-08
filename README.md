@@ -16,6 +16,7 @@ A simple Library Management System developed using Core Java. This project demon
 -> Technologies Used
 
 * Java
+* CRUD Operations
 * OOP Concepts
 * ArrayList
 * File Handling
